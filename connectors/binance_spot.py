@@ -14,7 +14,7 @@ from typing import Dict
 
 import structlog
 from binance import AsyncClient, BinanceSocketManager
-from utils.data_methods import Depth, Level, Ticker, UpdateType
+from ..utils.data_methods import Depth, Level, Ticker, UpdateType
 
 
 class BinanceSpotConnector:

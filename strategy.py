@@ -63,9 +63,9 @@ from typing import List, Optional, Tuple, Union
 
 import numpy as np
 import structlog
-from connectors.base_connector import _get_connector
-from utils.async_utils import safe_ensure_future
-from utils.data_methods import (
+from .connectors.base_connector import _get_connector
+from .utils.async_utils import safe_ensure_future
+from .utils.data_methods import (
     ConnectorBase,
     ExponentialMovingAverage,
     Order,
@@ -79,10 +79,10 @@ from utils.data_methods import (
     TriggerType,
     UpdateType,
 )
-from utils.metrics_publisher import MetricsMessage, MetricsPublisher
-from utils.misc_utils import load_config
-from utils.parameters_manager import Param, ParamsManager
-from utils.risk_manager import RiskManager
+from .utils.metrics_publisher import MetricsMessage, MetricsPublisher
+from .utils.misc_utils import load_config
+from .utils.parameters_manager import Param, ParamsManager
+from .utils.risk_manager import RiskManager
 
 
 class RawFairPrice:

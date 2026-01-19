@@ -8,12 +8,12 @@ trading platform.
 """
 from typing import TYPE_CHECKING
 
-from connectors.binance_spot import BinanceSpotConnector
-from connectors.bybit_uta import BybitUTAConnector
-from connectors.paradex_perp import ParadexPerpConnector
+from ..connectors.binance_spot import BinanceSpotConnector
+from ..connectors.bybit_uta import BybitUTAConnector
+from ..connectors.paradex_perp import ParadexPerpConnector
 
 if TYPE_CHECKING:
-    from utils.data_methods import ConnectorBase
+    from ..utils.data_methods import ConnectorBase
 
 
 def _get_connector(name: str, **kwargs) -> 'ConnectorBase':

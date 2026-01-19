@@ -21,8 +21,8 @@ from paradex_py import Paradex
 from paradex_py.api.ws_client import ParadexWebsocketChannel
 from paradex_py.common.order import Order as ParadexOrder, OrderSide as ParadexOrderSide, OrderType as ParadexOrderType
 from paradex_py.environment import PROD, TESTNET
-from utils.api_utils import SyncRateLimiter
-from utils.data_methods import (
+from ..utils.api_utils import SyncRateLimiter
+from ..utils.data_methods import (
     AccountInfo,
     ConnectorBase,
     Depth,

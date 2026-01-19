@@ -7,8 +7,8 @@ pricing for buy and sell orders.
 
 import structlog
 from decimal import Decimal as D
-from strategy import BasePricer, RawFairPrice
-from utils.data_methods import PriceType, Side
+from .strategy import BasePricer, RawFairPrice
+from .utils.data_methods import PriceType, Side
 
 class PerpPricer(BasePricer):
     """

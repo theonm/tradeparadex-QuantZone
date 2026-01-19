@@ -16,8 +16,8 @@ import os
 import signal
 import traceback
 import sys
-from strategy import PerpMarketMaker
-from pricer_perps import PerpPricer
+from .strategy import PerpMarketMaker
+from .pricer_perps import PerpPricer
 
 # Configure structlog
 def configure_logging():

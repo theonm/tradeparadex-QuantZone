@@ -17,7 +17,7 @@ from typing import Dict
 import numpy as np
 import structlog
 from pybit.unified_trading import HTTP, WebSocket
-from utils.data_methods import (
+from ..utils.data_methods import (
     ConnectorBase,
     Depth,
     Level,
@@ -30,7 +30,7 @@ from utils.data_methods import (
     Position,
     AccountInfo
 )
-from utils.async_utils import safe_ensure_future
+from ..utils.async_utils import safe_ensure_future
 
 
 class BybitUTAConnector(ConnectorBase):

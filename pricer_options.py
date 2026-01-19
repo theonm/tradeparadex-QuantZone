@@ -10,8 +10,8 @@ from decimal import Decimal as D
 import numpy as np
 import structlog
 from scipy.stats import norm
-from strategy import BasePricer, RawFairPrice
-from utils.data_methods import PriceType, Side
+from .strategy import BasePricer, RawFairPrice
+from .utils.data_methods import PriceType, Side
 
 
 class OptionPricer(BasePricer):

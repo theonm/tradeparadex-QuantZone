@@ -1,6 +1,6 @@
 import pytest
 from decimal import Decimal as D
-from strategy import PerpMarketMaker, Proposal, PriceSize, Side, PriceType, RawFairPrice
+from ..strategy import PerpMarketMaker, Proposal, PriceSize, Side, PriceType, RawFairPrice
 
 class MockPricer:
     def __init__(self, strategy):

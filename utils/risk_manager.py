@@ -11,7 +11,7 @@ import datetime as dt
 import numpy as np
 from decimal import Decimal as D
 from typing import TYPE_CHECKING, List, Optional
-from utils.data_methods import PriceType
+from ..utils.data_methods import PriceType
 
 if TYPE_CHECKING:
     from start import PerpMarketMaker
